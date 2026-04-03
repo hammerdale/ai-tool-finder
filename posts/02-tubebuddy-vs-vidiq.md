@@ -11,12 +11,14 @@ Want to grow your YouTube channel? Two tools dominate the market — here's my h
 - **Cookie:** 30 days
 - **Price:** Starts at $5/month
 - **Best for:** Channel optimization, keyword research
+- **Try free:** [tubebuddy.com](https://tubebuddy.com)
 
 ## VidIQ — Best for Advanced Users
 - **Commission:** 30% lifetime recurring  
 - **Cookie:** 60 days
 - **Price:** Starts at $15/month
 - **Best for:** Deep analytics, trend spotting
+- **Try free:** [vidiq.com](https://vidiq.com)
 
 ## The Math
 
@@ -30,10 +32,6 @@ Higher commission + lower price point = easier conversions. The 50% lifetime rec
 
 ---
 
-**Which tool interests you more?** Reply and let me know — I'll dive deeper into whichever you choose.
+**Get started:** [Download TubeBuddy Free](https://tubebuddy.com)
 
 *Subscribe to AI Tool Finder for more honest tool reviews.*
-
-**Affiliate links:**
-- TubeBuddy: [link coming soon]
-- VidIQ: [link coming soon]
